@@ -24,4 +24,18 @@
 
 
 class WeatherLog:
-    pass
+    def __init__(self):
+        self.temperatures = {}
+
+    def add_temperature(self, day, temp):
+        self.temperatures[day] = temp
+
+    def get_average(self):
+        if not self.temperatures:
+            return 0
+        return sum(self.temperatures.values()) / len(self.temperatures)
+
+    def get_max_day(self):
+        if not self.temperatures:
+            return None
+        return max(self.temperatures, key=self.temperatures.get)
