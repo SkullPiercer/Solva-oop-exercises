@@ -3,11 +3,11 @@ import pytest
 from tasks import Timer, ToDoList, User, WeatherLog
 
 FIRST_TASK_DATA = {
-    'andrey': 18,
-    'Oleg': 13,
-    'Александр': 24,
-    'Ксюша': 31,
-    'макс': 25,
+    "andrey": 18,
+    "Oleg": 13,
+    "Александр": 24,
+    "Ксюша": 31,
+    "макс": 25,
 }
 
 
